@@ -1,5 +1,5 @@
 Repository Folders:
-* Root
+* [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
 * _data
 * Agreements
 * Airports
