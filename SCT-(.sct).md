@@ -1,4 +1,4 @@
-[[INFO]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
+[ [INFO] ](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
 
 [AIRPORT]
 
