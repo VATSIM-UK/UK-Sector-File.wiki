@@ -12,5 +12,5 @@ Repository Folders:
 * Sectors
 
 File Contents:
-* SCT (.sct)
-* ESE (.ese)
+* [SCT (.sct)](https://github.com/VATSIM-UK/UK-Sector-File/wiki/SCT-(.sct))
+* [ESE (.ese)](https://github.com/VATSIM-UK/UK-Sector-File/wiki/ESE-(.ese))
