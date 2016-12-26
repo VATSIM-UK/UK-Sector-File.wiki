@@ -1,0 +1,15 @@
+Welcome to the UK Sector File wiki! Here, authors will:
+* describe the contents of the repository;
+* how (and why) our files are formatted in the way they are;
+* provide step-by-step guides to creating new features (e.g. an SMR).
+
+***
+
+The [EuroScope Wiki](http://www.euroscope.hu/mediawiki/index.php?title=Main_Page) contains some information about:
+* the [contents (and format) of ESE files](http://www.euroscope.hu/mediawiki/index.php?title=ESE_Files_Description);
+* the [definition of positions](http://www.euroscope.hu/mediawiki/index.php?title=Positions_definition);
+* the definition of [sectorlines](http://www.euroscope.hu/mediawiki/index.php?title=SECTORLINE_Definition) and [sectors](http://www.euroscope.hu/mediawiki/index.php?title=SECTOR_Definition).
+
+***
+
+Over the coming weeks and months, this Wiki will elaborate on the contents of the ESE and how the UK uses/adds elements not described on the EuroScope Wiki, in addition to a comprehensive guide to the files that make up our SCT file. In the meantime, if you require any support, our 'Slack' channel (#uksectorfile) is the best place to find assistance!
