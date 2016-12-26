@@ -1,4 +1,4 @@
-<img src="https://lh5.googleusercontent.com/_-siLMRcD-hMpCgELGGtgc1Esg2F8hVP55C9SVEAthYJtwd_9Nk-TYcOLFOwbSbnA9WolJpdSGmXIR8=w1920-h950-rw" width="400">
+<img src="https://s29.postimg.org/q5o2t3efr/Euro_Scope_Logo.png" width="400">
 
 # Welcome to the UK Sector File Wiki!  
 
