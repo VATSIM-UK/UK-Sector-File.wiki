@@ -1,4 +1,8 @@
-Welcome to the UK Sector File wiki! Here, authors will:
+<img src="https://lh5.googleusercontent.com/_-siLMRcD-hMpCgELGGtgc1Esg2F8hVP55C9SVEAthYJtwd_9Nk-TYcOLFOwbSbnA9WolJpdSGmXIR8=w1920-h950-rw" width="400">
+
+# Welcome to the UK Sector File Wiki!  
+
+Here, authors will:
 * describe the contents of the repository;
 * how (and why) our files are formatted in the way they are;
 * provide step-by-step guides to creating new features (e.g. an SMR).
