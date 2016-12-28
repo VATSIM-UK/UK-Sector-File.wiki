@@ -1,4 +1,5 @@
 [Using Labels](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Label-Usage)
+[Using Milestones](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Milestones)
 
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
