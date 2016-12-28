@@ -1,3 +1,5 @@
+[Using Labels](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Label-Usage)
+
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
 * _data
