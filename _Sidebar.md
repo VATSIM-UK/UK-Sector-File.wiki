@@ -7,6 +7,7 @@ Repository Folders:
 * _data
 * Agreements
 * Airports
+    *VRPs.txt
 * Airways
 * ARTCC
 * Doc
