@@ -2,6 +2,9 @@
 
 [Using Milestones](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Milestones)
 
+Useful information:
+*[Coordinates](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Coordinates)
+
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
 * _data
