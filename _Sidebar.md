@@ -8,7 +8,7 @@ Useful information:
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
 * [_data](https://github.com/VATSIM-UK/UK-Sector-File/wiki/_data)
-* Agreements
+* [Agreements](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Agreements)
 * Airports
     * [VRPs.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/VRPs.txt)
 * Airways
