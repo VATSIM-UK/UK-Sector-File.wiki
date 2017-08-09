@@ -1,8 +1,8 @@
-#_data\Old#
+# _data\Old#
 
 This folder contains files of various formats, containing data from superseded, removed, or previous trial procedures. 
 
-#_data\SMR Files#
+# _data\SMR Files#
 
 This folder contains **.kmz** (google Earth) files that relate to the ground layout at various airfields. The files are used to draw SMR layouts using the [REGIONS] section of the sector file.
 
