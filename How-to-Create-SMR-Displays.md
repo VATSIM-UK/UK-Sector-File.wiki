@@ -82,4 +82,4 @@ The text you wish to display should be at the start of the line with quote marks
 ```
 
 ## Help
-Help is provided on the [VATSIM-UK Community Forums](http://community.vatsim.uk), so if you have any questions put a topic up and someone will help!
+Help is provided on the [VATSIM-UK Community Forums](https://community.vatsim.uk/forum/193-uk-sector-file-controller-pack/), so if you have any questions put a topic up and someone will help!
