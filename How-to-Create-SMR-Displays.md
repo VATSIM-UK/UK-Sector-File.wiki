@@ -20,7 +20,12 @@ EuroScope reads the data from the sector file sequentially and as such, will dra
 
 The order for this particular SMR is
 1 Apron/Taxiway
+
 2 Runway
+
 3 Disused Areas
+
 4 Grass Areas
+
 5 Buildings
+
