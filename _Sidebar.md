@@ -4,6 +4,7 @@
 
 Useful information:
 * [Coordinates](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Coordinates)
+* [How to Create SMR Displays](https://github.com/VATSIM-UK/UK-Sector-File/wiki/How-to-Create-SMR-Displays)
 
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
