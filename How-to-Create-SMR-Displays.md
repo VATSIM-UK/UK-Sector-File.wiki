@@ -55,6 +55,9 @@ The compiler will call for this data in the [GEO] Section
 This will generally only include lines for holding points.
 
 This data should be in the format of point to point (sets of) coordinates. i.e. EuroScope will draw a line from the first point, to the point on the same line
+
+The coordinates should be followed by a colour definition e.g."smrYellow" and a comment to identify what the line shows.
+
 ```EGPF Glasgow                  S999.00.00.000 E999.00.00.000 S999.00.00.000 E999.00.00.000
 ;Holding points
 N055.52.42.599 W004.25.07.090 N055.52.42.631 W004.25.06.005 smrYellow ;A1
