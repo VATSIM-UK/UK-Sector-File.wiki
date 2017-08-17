@@ -6,6 +6,7 @@
 ## Drawing The Layout
 You draw the various areas of the airport using Google Earth's polygon tool as shown below
 ![Google Earth Polygon Tool](https://i.gyazo.com/716676eeb7e5c8798a575bd7bcb5678e.jpg)
+Holding Points reside in the [GEO] section of the Sector File and should be drawn using the path tool in Google Earth.
 The drawings on Google Earth should include the following
 - Aprons/Taxiways
 - Grass Areas
