@@ -76,3 +76,6 @@ The data should be either taken from the associated textual data (e.g for stand 
 The text you wish to display should be at the start of the line with quote marks ("") surrounding it, followed by the coordinates, followed by a colour defintion such as "standHold"
 ```"B1" N055.52.36.703 W004.25.16.450 standHold
 ```
+
+## Help
+Help is provided on the [VATSIM-UK Community Forums](http://community.vatsim.uk), so if you have any questions put a topic up and someone will help!
