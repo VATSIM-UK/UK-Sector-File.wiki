@@ -39,12 +39,13 @@ The data for this should be placed in \Airports\{ICAO}\SMR\Regions.txt
 The compiler will call for this data in the [REGIONS] Section
 
 This data should be in the format of single coordinates. i.e. EuroScope will attempt to join any gaps, such that it will create a polygon.
-    ; - Gama_Hangars
-    REGIONNAME Glasgow 
-    terminal  N055.52.18.009 W004.25.30.965
-    N055.52.17.533 W004.25.28.636
-    N055.52.20.992 W004.25.26.411
-    N055.52.21.486 W004.25.28.800
+```; - Gama_Hangars
+REGIONNAME Glasgow 
+terminal  N055.52.18.009 W004.25.30.965
+N055.52.17.533 W004.25.28.636
+N055.52.20.992 W004.25.26.411
+N055.52.21.486 W004.25.28.800
+```
 
 ## GEO Data
 The data for this should be placed in \Airports\{ICAO}\SMR\GEO.txt
@@ -54,12 +55,13 @@ The compiler will call for this data in the [GEO] Section
 This will generally only include lines for holding points.
 
 This data should be in the format of point to point (sets of) coordinates. i.e. EuroScope will draw a line from the first point, to the point on the same line
-    EGPF Glasgow                  S999.00.00.000 E999.00.00.000 S999.00.00.000 E999.00.00.000
-    ;Holding points
-    N055.52.42.599 W004.25.07.090 N055.52.42.631 W004.25.06.005 smrYellow ;A1
-    N055.52.39.081 W004.25.09.844 N055.52.38.628 W004.25.09.177 smrYellow ;A2
-    N055.52.16.535 W004.25.40.292 N055.52.16.304 W004.25.39.186 smrYellow ;A3
-    N055.52.36.299 W004.25.19.012 N055.52.36.625 W004.25.17.074 smrYellow ;B1
+```EGPF Glasgow                  S999.00.00.000 E999.00.00.000 S999.00.00.000 E999.00.00.000
+;Holding points
+N055.52.42.599 W004.25.07.090 N055.52.42.631 W004.25.06.005 smrYellow ;A1
+N055.52.39.081 W004.25.09.844 N055.52.38.628 W004.25.09.177 smrYellow ;A2
+N055.52.16.535 W004.25.40.292 N055.52.16.304 W004.25.39.186 smrYellow ;A3
+N055.52.36.299 W004.25.19.012 N055.52.36.625 W004.25.17.074 smrYellow ;B1
+```
 
 ## Labels
 The data for this should be placed in \Airports\{ICAO}\SMR\Labels.txt
@@ -69,4 +71,5 @@ The compiler will call for this data in the [LABELS] Section
 The data should be either taken from the associated textual data (e.g for stand positions) or can be created using the .sline command in EuroScope to provide an uncluttered display (e.g. for Holding Point  labels).
 
 The text you wish to display should be at the start of the line with quote marks ("") surrounding it, followed by the coordinates, followed by a colour defintion such as "standHold"
-    "B1" N055.52.36.703 W004.25.16.450 standHold
+```"B1" N055.52.36.703 W004.25.16.450 standHold
+```
