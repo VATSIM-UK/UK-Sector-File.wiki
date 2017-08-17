@@ -74,7 +74,11 @@ The compiler will call for this data in the [LABELS] Section
 The data should be either taken from the associated textual data (e.g for stand positions) or can be created using the .sline command in EuroScope to provide an uncluttered display (e.g. for Holding Point  labels).
 
 The text you wish to display should be at the start of the line with quote marks ("") surrounding it, followed by the coordinates, followed by a colour defintion such as "standHold"
-``` B1 N055.52.36.703 W004.25.16.450 standHold
+``` ;Holding Points
+"A1" N054.39.47.986 W006.11.50.773 standHold
+"A2" N054.39.48.474 W006.11.57.580 standHold
+"A3" N054.39.41.214 W006.12.25.046 standHold
+"B" N054.39.32.855 W006.12.51.062 standHold
 ```
 
 ## Help
