@@ -17,7 +17,7 @@ The drawings on Google Earth should include the following
 
 ## Understanding EuroScope Draw Order
 EuroScope reads the data from the sector file sequentially and as such, will draw regions on top of one another. It is important to plan the order in which regions are drawn, to not only ensure that the data is displayed correctly, but if done well can reduce the amount of data, reducing associated loading time. The GIF below shows the layers being added to the Glasgow SMR, one on top of another to highlight the EuroScope draw logic
-![Glasgow SMR](https://ibb.co/nGmGxF)
+![Glasgow SMR](https://preview.ibb.co/kgS0Pv/Glasgow_SMR.gif)
 
 The order for this particular SMR is:-
 1. Apron/Taxiway
