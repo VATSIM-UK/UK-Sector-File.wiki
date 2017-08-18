@@ -12,8 +12,14 @@ The drawings on Google Earth should include the following
 - Aprons/Taxiways
 - Grass Areas
 - Buildings
-- Disused Areas (ass applicable)
+- Disused Areas (as applicable)
 - Holding Points
+
+## Using Image Overlays
+Sometimes, the aerial image provided by Google isn't up to date, and won;t reflect the current layout of the airfield. For these situations, you can use the image overlay tool in Google Earth.
+
+The image below shows a new, amended parking chart, overlayed on Glasgow. Cul de-sac N has been extended to include stand 37, we can use the outlines provided on the chart to draw the apron region in this section, rather than the aerial image. Use the surrounding taxiways/buildings to align the chart to the aerial image
+![Glasgow Image Overlay](https://i.gyazo.com/7497d518f9584b90dafbe4013e69ec3f.jpg)
 
 ## Converting KMZ to SCT
 Once all areas have been completely drawn in Google Earth, they should be placed in a folder and packaged as one KMZ file.
@@ -34,12 +40,21 @@ The order for this particular SMR is:-
 Therefore the first section in the [REGIONS] data will be the aprons, the last will be the buildings.
 
 ## Regions Data
-The data for this should be placed in \Airports\{ICAO}\SMR\Regions.txt
+The data for this should be placed in \Airports\[ICAO]\SMR\Regions.txt
 
 The compiler will call for this data in the [REGIONS] Section
 
 This data should be in the format of single coordinates. i.e. EuroScope will attempt to join any gaps, such that it will create a polygon.
-```; - Gama_Hangars
+
+The regions should begin with a commented line, describing the object, area or feature.
+
+This should be followed by "REGIONNAME [Airport]" It is important to name all the region objects for a single SMR display the same so that it will display one option for the whole of an airfield.
+
+The first line of coordinates should be prefixed by the colour definition e.g. "terminal"
+
+An example of one region object is shown below.
+```
+; - Gama_Hangars
 REGIONNAME Glasgow 
 terminal  N055.52.18.009 W004.25.30.965
 N055.52.17.533 W004.25.28.636
