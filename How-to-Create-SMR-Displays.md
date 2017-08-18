@@ -16,7 +16,7 @@ The drawings on Google Earth should include the following
 - Holding Points
 
 ## Using Image Overlays
-Sometimes, the aerial image provided by Google isn't up to date, and won;t reflect the current layout of the airfield. For these situations, you can use the image overlay tool in Google Earth.
+Sometimes, the aerial image provided by Google isn't up to date, and won't reflect the current layout of the airfield. For these situations, you can use the image overlay tool in Google Earth.
 
 The image below shows a new, amended parking chart, overlayed on Glasgow. Cul de-sac N has been extended to include stand 37, we can use the outlines provided on the chart to draw the apron region in this section, rather than the aerial image. Use the surrounding taxiways/buildings to align the chart to the aerial image
 ![Glasgow Image Overlay](https://i.gyazo.com/7497d518f9584b90dafbe4013e69ec3f.jpg)
