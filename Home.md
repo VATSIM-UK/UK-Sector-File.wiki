@@ -16,4 +16,4 @@ The [EuroScope Wiki](http://www.euroscope.hu/mediawiki/index.php?title=Main_Page
 
 ***
 
-Over the coming weeks and months, this Wiki will elaborate on the contents of the ESE and how the UK uses/adds elements not described on the EuroScope Wiki, in addition to a comprehensive guide to the files that make up our SCT file. In the meantime, if you require any support, our 'Slack' channel (#uksectorfile) is the best place to find assistance!
+Over the coming weeks and months, this Wiki will elaborate on the contents of the ESE and how the UK uses/adds elements not described on the EuroScope Wiki, in addition to a comprehensive guide to the files that make up our SCT file. In the meantime, if you require any support, our 'Slack' channel (#ops_uk_sectorfile) is the best place to find assistance!
