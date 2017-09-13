@@ -1,3 +1,6 @@
+**UPDATE** - Coordinate converter link added below
+
+---
 ### Coordinates
 
 Coordinates are used to pinpoint the exact location of an object / place / landmark on the earth's surface. For this, we use two bits of information. These are the object's _longitude_ and _latitude_. Both longitude and latitude are measures in degrees. Every 1 degree can be split up into 60 minutes and each minute split up into 60 seconds (60ths) or decimals (100ths). A publication listing latitude and longitude should somewhere state which unit is being used.
@@ -10,7 +13,15 @@ It should now be noted that even though latitude can only go to 90 degrees, we n
 
 Coordinates are used throughout the various sub-files used to create the Sector File. The way coordinates are written in the Sector File and how coordinates are written in the source documents (usually airport specific textual data) are slightly different. In the airport textual data (taken directly from the Gatwick publication) the coordinates for the Billingshurst VRP are written as follows: 510054N 002700W
 
-As those coordinates stand, we cannot use them in the Sector file. In order to write this set of coordinates in a way the Sector File can use them, a few things need to be swapped around and added. As degrees are made up up degrees, minutes and seconds, the first six figure section "510054" can be split up into three parts. These are 51, 00 and 54. (This can now be written as 51.00.54). Below is a flow of how to change the textual data coordinates into Sector File coordinates:
+As those coordinates stand, we cannot use them in the Sector file. In order to write this set of coordinates in a way the Sector File can use them, a few things need to be swapped around and added. As degrees are made up up degrees, minutes and seconds, the first six figure section "510054" can be split up into three parts. These are 51, 00 and 54. (This can now be written as 51.00.54). 
+
+### [NATS to ESCO Tool](https://beta.vatsim.uk/es_tools/gps_nats_to_es.php)
+
+This tool converts coordinates in the 'NATS' format (as in the textual data), to 'Euroscope' format, as described above.
+
+### Manual Conversion
+
+Below is a flow of how to change the textual data coordinates into Sector File coordinates:
 
 * Firstly, the N at the end of 510054N needs to be brought to the front to make N510054
 * We then split up the coordinates as described above. N510054 -> N51.00.54
