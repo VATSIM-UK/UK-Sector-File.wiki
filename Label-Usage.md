@@ -6,7 +6,7 @@ This label should be used for both Issues and PRs in order to label changes as h
 
 ## [bug](https://github.com/VATSIM-UK/UK-Sector-File/labels/bug)
 
-This label should be used for both Issues and PRs in order to label changes that need to take place in order to fix a bug. For example, when online rings are not displaying as they should do (see [#443](https://github.com/VATSIM-UK/UK-Sector-File/issues/443), or when a coordinate error has resulted in something displaying incorrectly (see [#448](https://github.com/VATSIM-UK/UK-Sector-File/issues/448)).
+This label should be used for both Issues and PRs in order to label changes that need to take place in order to fix a bug. For example, when online rings are not displaying as they should do (see [#443](https://github.com/VATSIM-UK/UK-Sector-File/issues/443)), or when a coordinate error has resulted in something displaying incorrectly (see [#448](https://github.com/VATSIM-UK/UK-Sector-File/issues/448)).
 
 ## [enhancement](https://github.com/VATSIM-UK/UK-Sector-File/labels/enhancement)
 
