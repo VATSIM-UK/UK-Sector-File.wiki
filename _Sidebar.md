@@ -15,7 +15,7 @@ Repository Folders:
 * Airways
 * ARTCC
 * Doc
-* Misc
+* [Misc](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc)
 * Navaids
 * Ownership
 * Sectors
