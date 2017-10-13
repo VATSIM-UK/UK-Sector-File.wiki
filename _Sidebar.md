@@ -18,7 +18,7 @@ Repository Folders:
 * [Misc](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc)
 * Navaids
 * Ownership
-* Sectors
+* [Sectors](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Sectors)
 
 File Contents:
 * [SCT (.sct)](https://github.com/VATSIM-UK/UK-Sector-File/wiki/SCT-(.sct))
