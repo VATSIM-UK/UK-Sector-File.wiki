@@ -1,4 +1,3 @@
-# \Sectors
 This area of the sector file contains the definition for dynamic sector boundaries (SECTORLINE definitions) and static sector boundaries.
 
 ## File Structure
