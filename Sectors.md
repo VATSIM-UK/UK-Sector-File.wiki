@@ -16,7 +16,7 @@ Static boundaries are defined in the [SIDSSTARS] section of the sector file.
 
 Dynamic Boundaries follow the format given by the [EuroScope SECTORLINE defintion](http://www.euroscope.hu/mediawiki/index.php?title=SECTORLINE_Definition).
 
-More information on the operation of the SECTORLINE defintion can be found on the EuroScope Wiki http://www.euroscope.hu/mediawiki/index.php?title=ESE_Files_Description#The_Sectorline_Subsection
+The interactions of the different parts of the SECTORLINE definition are described on the [EuroScope Wiki](http://www.euroscope.hu/mediawiki/index.php?title=ESE_Files_Description#The_Sectorline_Subsection)
 
 ## Data Format (Static)
 
