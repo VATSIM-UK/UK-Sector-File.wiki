@@ -37,15 +37,15 @@ Once issues have been meged into the master branch, you can delete issues on you
 There are three main elemts to this, to ensure that going forward into the next cycle, you are branching from the latest version of the master.
 
 Adding the master 
-    git remote add upstream git@github.com:VATSIM-UK/UK-Sector-File.git
+`git remote add upstream git@github.com:VATSIM-UK/UK-Sector-File.git`
 This tells git where to find the new master version you want to be rebased with
 
 Fetch the master
-    git fetch upstream
+`git fetch upstream`
 This gets the data
 
 Rebase
-    git rebase upstream/master
+`git rebase upstream/master`
 
 Your fork should now be sync'd with the UK master, without any commit mess in doing this process, thus when you branch, make changes and open your first PR, only the commit message from the changes should be visible and nothing else.
 
