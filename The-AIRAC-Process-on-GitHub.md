@@ -38,10 +38,12 @@ There are three main elemts to this, to ensure that going forward into the next 
 
 Adding the master 
 `git remote add upstream git@github.com:VATSIM-UK/UK-Sector-File.git`
+
 This tells git where to find the new master version you want to be rebased with
 
 Fetch the master
 `git fetch upstream`
+
 This gets the data
 
 Rebase
