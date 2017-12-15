@@ -22,9 +22,14 @@ The interactions of the different parts of the SECTORLINE definition are describ
 
 The static boundaries should be defined using the old GEO format, commenting each line with the associated dynamic boundary, making an update easier to apply in the future, as given in the example below.
 
-`Scottish AC East            S999.00.00.000 E999.00.00.000 S999.00.00.000 E999.00.00.000
+`Scottish AC East           S999.00.00.000 E999.00.00.000 S999.00.00.000 E999.00.00.000
                             N059.20.00.000 W010.00.00.000 N060.30.00.000 W010.00.00.000 ;Heb_EGGX
+
                             N060.30.00.000 W010.00.00.000 N061.00.00.000 W007.00.00.000 ;Heb_BIRD Del Inner
+
                             N061.00.00.000 W007.00.00.000 N061.00.00.000 W005.30.00.000 ;Heb_BIRD
+
                             N061.00.00.000 W005.30.00.000 N061.00.00.000 W000.00.00.000 ;Mor_BIRD
-                            N061.00.00.000 E000.00.00.000 N059.59.31.000 E000.00.54.000 ;Mor_ENSV`
+
+                            N061.00.00.000 E000.00.00.000 N059.59.31.000 E000.00.54.000 ;Mor_ENSV
+ `
