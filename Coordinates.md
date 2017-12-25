@@ -1,4 +1,4 @@
-**UPDATE** - Coordinate converter link added below
+**UPDATE** - Coordinate converter link updated
 
 ---
 ### Coordinates
@@ -15,7 +15,7 @@ Coordinates are used throughout the various sub-files used to create the Sector 
 
 As those coordinates stand, we cannot use them in the Sector file. In order to write this set of coordinates in a way the Sector File can use them, a few things need to be swapped around and added. As degrees are made up up degrees, minutes and seconds, the first six figure section "510054" can be split up into three parts. These are 51, 00 and 54. (This can now be written as 51.00.54). 
 
-### [NATS to ESCO Tool](https://beta.vatsim.uk/es_tools/gps_nats_to_es.php)
+### [NATS to ESCO Tool](https://sectorfile.vatsim.uk/tools/gps_nats_to_es.php)
 
 This tool converts coordinates in the 'NATS' format (as in the textual data), to 'Euroscope' format, as described above.
 
