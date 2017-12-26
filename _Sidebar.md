@@ -11,6 +11,7 @@ Repository Folders:
 * [_data](https://github.com/VATSIM-UK/UK-Sector-File/wiki/_data)
 * [Agreements](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Agreements)
 * Airports
+    * [Basic.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Basic.txt)
     * [VRPs.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/VRPs.txt)
 * Airways
 * ARTCC
