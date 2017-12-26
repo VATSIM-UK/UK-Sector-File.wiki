@@ -1,4 +1,4 @@
-# Airport/EGXX/Airspace Bases.txt
+# Airports/EG**/Airspace Bases.txt
 
 These files contain airspace base freetext for those areas of controlled airspace that 'belong' to an airport (i.e. CTAs). Example for Luton CTA 1:
 
@@ -15,6 +15,24 @@ Note:
 
 This file contains any remaining airspace bases that are required. Generally speaking, the maximum base that would be labelled is FL190 (since most FL195+ areas are displayed by a black region on the controller's display), though there are a few instances where this isn't the case - most notably, in the Southern CTA north of Stansted.
 
-File contents ordering:
+Order of the main file's contents:
+
 1. TMAs/CTAs/CTRs - in alphabetical order.
 2. Remaining airways labels - no particular order.
+
+Formatting example:  
+`;Clacton CTA 2 A FL105-FL195`  
+`N052.09.57.055:E001.24.27.356:Airspace Bases:FL105`
+
+* The first line is a full description of the airspace that the label covers. When creating airspace base labels, the chart **ENR 6.1.4.1** is the best reference
+   * For bases that are for portions of one or more airways, the same full description should be added:  
+     ![](https://i.gyazo.com/7a486db44cab61873431d0d09c8f99f0.png)  
+     e.g. `N42/N862 A FL95-FL195`
+* Unlike airport-related airspace bases, bases in this file should be in the freetext format that EuroScope understands directly...  
+LAT:LONG:Airspace Bases:LABEL
+* Again, note the requirement for colons.
+* If a base is an altitude, in order to differentiate from airport airspace bases, an apostrophe should NOT be added.
+
+## Overlap between airport and upper airspace bases
+
+WIP
