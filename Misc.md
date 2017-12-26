@@ -6,7 +6,7 @@ This page is a **WIP** (21/09 HS)
 This folder contains a lot of other information that doesn't warrant a whole section elsewhere! The most important bits (i.e. the ones that are likely to need to be edited) will be highlighted below, but there will be some files that don't need covering as they'll stand the test of AIRAC time!
 
 # Freetext
-This includes airspace bases.
+This includes [upper airspace bases](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases).
 
 # Geo
 This includes coastline data.
