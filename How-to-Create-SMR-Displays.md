@@ -54,7 +54,7 @@ The first line of coordinates should be prefixed by the colour definition e.g. "
 
 An example of one region object is shown below.
 ```
-; - Gama_Hangars
+;Gama_Hangars
 REGIONNAME Glasgow 
 terminal  N055.52.18.009 W004.25.30.965
 N055.52.17.533 W004.25.28.636
