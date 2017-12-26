@@ -1,6 +1,6 @@
 [ [INFO] ](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
 
-[AIRPORT]
+[[AIRPORT]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Basic.txt)
 
 [RUNWAY]
 
