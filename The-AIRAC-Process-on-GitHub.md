@@ -5,7 +5,7 @@ Aeronautical information is constantly changing: airspace structures and routes 
  
 This can only be achieved by following the AIRAC system.
 
-We attempt to follow the AIRAC cycles as closely as possible on VATSIM, creating and amending data to ensure controllers and pilots are using the most up to date procedures. AIRAC data for the UK is controlled by NATS, using their IAIP portal, we can access this data to ensure VATSIM-UK rolls with the times.
+We attempt to follow the AIRAC cycles as closely as possible on VATSIM, creating and amending data to ensure controllers and pilots are using the most up to date procedures. AIRAC data for the UK is controlled by NATS, using their IAIP portal, we can access this data to ensure VATSIM UK rolls with the times.
 
 ## Timeline
 **AIRAC +28** Downloading the AIRAC change documents to our local google drive folder (for correct linking in issues)
