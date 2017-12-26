@@ -2,6 +2,7 @@
 
 [FREETEXT]
 * [Airspace Bases](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases)
+* [VRPs](https://github.com/VATSIM-UK/UK-Sector-File/wiki/VRPs.txt)
 
 [SIDSSTARS]
 * [Static Sector Boundaries](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Sectors)
