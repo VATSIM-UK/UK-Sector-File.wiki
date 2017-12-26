@@ -3,9 +3,9 @@
 # Welcome to the UK Sector File Wiki!  
 
 Here, authors will:
-* describe the contents of the repository;
-* how (and why) our files are formatted in the way they are;
-* provide step-by-step guides to creating new features (e.g. an SMR).
+* **describe the contents of the repository**;
+* **explain how (and why) our files are formatted in the way they are** - bear in mind that this might be more of an _attempt _to describe why the formatting is done in such ways... sometimes it's just because it is!;
+* **provide step-by-step guides to creating new features (e.g. an SMR)**.
 
 ***
 
