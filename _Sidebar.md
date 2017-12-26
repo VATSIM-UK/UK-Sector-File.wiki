@@ -15,6 +15,7 @@ Repository Folders:
     * [VRPs.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/VRPs.txt)
 * Airways
 * ARTCC
+    * [Danger Areas](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Danger-Areas)
 * Doc
 * [Misc](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc)
 * Navaids
