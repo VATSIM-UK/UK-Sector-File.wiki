@@ -5,6 +5,7 @@
 Useful information:
 * [Coordinates](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Coordinates)
 * [How to Create SMR Displays](https://github.com/VATSIM-UK/UK-Sector-File/wiki/How-to-Create-SMR-Displays)
+* WIP: [The AIRAC Process on GitHub](https://github.com/VATSIM-UK/UK-Sector-File/wiki/The-AIRAC-Process-on-GitHub)
 
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
