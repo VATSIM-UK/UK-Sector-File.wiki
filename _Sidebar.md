@@ -20,7 +20,7 @@ Repository Folders:
     * [Danger Areas](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Danger-Areas)
 * Doc
 * [Misc](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc)
-    * [Upper Airspace Bases](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases)
+    * [Upper Airspace Bases](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases#miscfreetext_airspace-basestxt)
 * Navaids
 * Ownership
 * [Sectors](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Sectors)
