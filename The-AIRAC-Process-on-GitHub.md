@@ -34,19 +34,19 @@ So, you've completed your first few issues, great job! Now, as we move to the ne
 Once issues have been meged into the master branch, you can delete issues on your local repository as these are no longer required. Obviously, only be sure to do this once you are 100% certain the issues have been merged by an admin.
 
 ### Updating your local repo
-There are three main elemts to this, to ensure that going forward into the next cycle, you are branching from the latest version of the master.
+There are three main elements to this, to ensure that going forward into the next cycle, you are branching from the latest version of the master.
 
-Adding the master 
-`git remote add upstream git@github.com:VATSIM-UK/UK-Sector-File.git`
+**Adding the master** (if you have already done this before, you don't need to repeat this step)  
+`git remote add upstream https://github.com/VATSIM-UK/UK-Sector-File.git`
 
 This tells git where to find the new master version you want to be rebased with
 
-Fetch the master
+**Fetch the master**  
 `git fetch upstream`
 
 This gets the data
 
-Rebase
+**Rebase**  
 `git rebase upstream/master`
 
 Your fork should now be sync'd with the UK master, without any commit mess in doing this process, thus when you branch, make changes and open your first PR, only the commit message from the changes should be visible and nothing else.
