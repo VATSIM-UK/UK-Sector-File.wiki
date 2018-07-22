@@ -4,11 +4,13 @@
 
 [RUNWAY]
 
-[VOR]
+[[VOR]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids#vor_non-uk--vor_uk)
 
-[NDB]
+[[NDB]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids#ndb_all)
 
-[FIXES]
+[[FIXES]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids)
+
+* except, fixes relating to RNAV SIDs, STARs, or approaches at airports, which are contained in Airports\EG**\Fixes.txt files
 
 [GEO]
 
