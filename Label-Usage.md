@@ -12,6 +12,10 @@ This label should be used for both Issues and PRs in order to label changes that
 
 This label should be used for both Issues and PRs in order to label changes that enhance the experience of using the sector file. Some examples might be by adding a (non-urgent) feature (such as online rings or a ground map), or perhaps improving an agreement's reliability.
 
+## [good first issue](https://github.com/VATSIM-UK/UK-Sector-File/labels/good%20first%20issue)
+
+This label should be used for Issues that are at a good level of difficulty for a new contributor, or someone with less experience of sector file development, to start working on. These issues should be extra clear with what exactly needs to be changed, and might even link to a Wiki page for further reading on how or why these changes are done.
+
 ## [on-hold](https://github.com/VATSIM-UK/UK-Sector-File/labels/on-hold)
 
 This label should be used for Issues that do not yet need to be worked on. The most typical reason for this will be that scenery updates are not expected and so making the changes now would be detrimental to the controller or pilot's situational awareness on the ground. Another reason may be that further research is required before a full solution to the issue can be proposed.
