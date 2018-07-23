@@ -14,7 +14,7 @@ This label should be used for both Issues and PRs in order to label changes that
 
 ## [good first issue](https://github.com/VATSIM-UK/UK-Sector-File/labels/good%20first%20issue)
 
-This label should be used for Issues that are at a good level of difficulty for a new contributor, or someone with less experience of sector file development, to start working on. These issues should be extra clear with what exactly needs to be changed, and might even link to a Wiki page for further reading on how or why these changes are done.
+This label should be used for Issues that are at a good level of difficulty for a new contributor, or someone with less experience of sector file development, to start working on. These issues should be extra clear with what exactly needs to be changed, and might even link to a Wiki page for further reading on how or why these changes are done. Github will use this tag to invite new users to contribute to the repository.
 
 ## [on-hold](https://github.com/VATSIM-UK/UK-Sector-File/labels/on-hold)
 
