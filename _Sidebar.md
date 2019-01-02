@@ -2,6 +2,8 @@
 
 [Using Milestones](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Milestones)
 
+[Using Projects](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Projects)
+
 Useful information:
 * [Coordinates](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Coordinates)
 * [How to Create SMR Displays](https://github.com/VATSIM-UK/UK-Sector-File/wiki/How-to-Create-SMR-Displays)
