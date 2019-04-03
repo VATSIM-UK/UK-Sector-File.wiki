@@ -58,7 +58,7 @@ Select the '_Observing_ [SECTOR DESCRIPTION]' that corresponds to the sector/con
 
 Some things to point out:
 
-* This only works for the '_Observing_ [SECTOR DESCRIPTION]' options, and not the '_Mentoring FIN_' or '_Mentoring TWR/APP_'. To observe these positions, we suggest you simply open the _Active airport/runway selector dialog_ and choose the airports for which you want to see the traffic populate lists for.
+* This only works for the '_Observing_ [SECTOR DESCRIPTION]' options, and not the '_Mentoring FIN_' or '_Mentoring TWR/APP_'. To observe TWR/APP positions, we suggest you simply open the _Active airport/runway selector dialog_ and choose the airports for which you want to see the traffic populate lists for.
 * All of the options will work as intended, regardless of whether that controller is online or not. Even if LON_C_CTR is not online on the network, selecting '_Observing LON_E_CTR_' will 'own' the area of LON_E_CTR (and LTC_E, LTC_NE). You do not require the position that you select to be online, in order to observe the traffic/airspace it would own.
 * The options are dynamic. So if you have selected '_Observing LON_E_CTR_' and LTC_NE_CTR is connected as a real controller, then you will only 'own' the airspace of LON_E_CTR and LTC_E_CTR.
 
