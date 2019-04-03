@@ -2,9 +2,11 @@ Alternative Sector Ownership is a powerful and useful tool that has been setup w
 
 As an observer, you need to make a quick change to the .ese file each time you get a new version of the sector file, but otherwise, it couldn't be any more hassle free (or anti-faff)! 
 
-[Please note that, at this time, it is only possible to _observe_ **area** sectors - and not TWR/APP - with full alternative ownership. This does not apply to mentoring.]
+***
 
-**Note:** All of these alternative ownerships only work as long as your primary frequency is 199.998 - i.e. that no primary frequency is selected within the voice setup dialog.
+**Note:** It is only possible to _observe_ **area** sectors - not TWR/APP positions - with full alternative ownership. (This does not apply to mentoring.)
+
+**Note:** All of these alternative ownerships only work as long as your primary frequency is **199.998** - i.e. that no primary frequency is selected within the voice setup dialog.
 
 # Set Up
 
