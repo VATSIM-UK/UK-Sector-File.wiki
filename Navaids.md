@@ -29,7 +29,7 @@ TF,CLN,51.848472,1.147589,0, ,0.0,0.0,0.0,0.0,1,6000,0,0,0,0,0,0,
 
 # FIXES_Lat Lon
 
-Unless our method for splitting the world up into latitudes and longitudes changes, these fixes will remain unchanged.
+Unless our method for splitting the world up into latitudes and longitudes changes, these fixes will remain unchanged. Forever.
 
 # FIXES_Non-UK
 
