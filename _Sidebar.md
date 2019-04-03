@@ -4,6 +4,8 @@ For Sector File Users:
 
 For Developers:
 * WIP: [The AIRAC Process on GitHub](https://github.com/VATSIM-UK/UK-Sector-File/wiki/The-AIRAC-Process-on-GitHub)
+* [Contributing Guide](https://github.com/VATSIM-UK/UK-Sector-File/blob/master/.github/Contributing.md)
+* More specifically, on [submitting pull requests](https://github.com/VATSIM-UK/UK-Sector-File/blob/master/.github/Contributing.md#pull-requests)...
 * [Coordinates](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Coordinates)
 * [How to Create SMR Displays](https://github.com/VATSIM-UK/UK-Sector-File/wiki/How-to-Create-SMR-Displays)
 * [Using Labels](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Label-Usage)
