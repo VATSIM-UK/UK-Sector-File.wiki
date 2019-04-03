@@ -4,6 +4,8 @@ As an observer, you need to make a quick change to the .ese file each time you g
 
 [Please note that, at this time, it is only possible to _observe_ **area** sectors - and not TWR/APP - with full alternative ownership. This does not apply to mentoring.]
 
+**Note:** All of these alternative ownerships only work as long as your primary frequency is 199.998 - i.e. that no primary frequency is selected within the voice setup dialog.
+
 # Set Up
 
 Open up the UK.ese file, and look for the following line, which is clearly labelled near the top:
