@@ -50,7 +50,9 @@ Instructions from then on are dependent on what role you would like, so pick the
 
 ## ...as an Observer
 
-Select the '_Observing_ [SECTOR DESCRIPTION]' that corresponds to the sector/controller you would like to observe. Some things to point out:
+Select the '_Observing_ [SECTOR DESCRIPTION]' that corresponds to the sector/controller you would like to observe, then click **OK** to close the window!
+
+Some things to point out:
 
 * This only works for the '_Observing_ [SECTOR DESCRIPTION]' options, and not the '_Mentoring FIN_' or '_Mentoring TWR/APP_'. To observe these positions, we suggest you simply open the _Active airport/runway selector dialog_ and choose the airports for which you want to see the traffic populate lists for.
 * All of the options will work as intended, regardless of whether that controller is online or not. Even if LON_C_CTR is not online on the network, selecting '_Observing LON_E_CTR_' will 'own' the area of LON_E_CTR (and LTC_E, LTC_NE). You do not require the position that you select to be online, in order to observe the traffic/airspace it would own.
@@ -58,12 +60,12 @@ Select the '_Observing_ [SECTOR DESCRIPTION]' that corresponds to the sector/con
 
 ## ...as a TWR/APP Mentor
 
-Select either '_Mentoring FIN_' or '_Mentoring TWR/APP_', then click OK to close the window!
+Select either '_Mentoring FIN_' or '_Mentoring TWR/APP_', then click **OK** to close the window!
 
 ![](https://i.imgur.com/b6m5wn0.png)
 
 ## ...as an Area Mentor
 
-Select the '_Observing _[SECTOR DESCRIPTION]' that corresponds to the position you are mentoring.
+Select the '_Observing_ [SECTOR DESCRIPTION]' that corresponds to the position you are mentoring, then click **OK** to close the window!
 
 If mentoring SCO_CTR, whilst STC_CTR is also online either as a controller or as another mentoring session, you should select '_Observing Scottish FIR (excl. STC_CTR)_'. [This will be implemented when [this pull request](https://github.com/VATSIM-UK/UK-Sector-File/pull/1666) is merged]
