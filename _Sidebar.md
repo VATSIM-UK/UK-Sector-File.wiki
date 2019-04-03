@@ -1,13 +1,13 @@
-[Using Labels](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Label-Usage)
+For Sector File Users:
+* WIP: [Using Alternative Ownership](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Alternative-Ownership)
 
-[Using Milestones](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Milestones)
-
-[Using Projects](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Projects)
-
-Useful information:
+For Developers:
+* WIP: [The AIRAC Process on GitHub](https://github.com/VATSIM-UK/UK-Sector-File/wiki/The-AIRAC-Process-on-GitHub)
 * [Coordinates](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Coordinates)
 * [How to Create SMR Displays](https://github.com/VATSIM-UK/UK-Sector-File/wiki/How-to-Create-SMR-Displays)
-* WIP: [The AIRAC Process on GitHub](https://github.com/VATSIM-UK/UK-Sector-File/wiki/The-AIRAC-Process-on-GitHub)
+* [Using Labels](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Label-Usage)
+* [Using Milestones](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Milestones)
+* [Using Projects](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Projects)
 
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
