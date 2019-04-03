@@ -1,5 +1,5 @@
 For Sector File Users:
-* WIP: [Using Alternative Ownership](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Alternative-Ownership)
+* [Using Alternative Ownership](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Alternative-Ownership)
 
 For Developers:
 * WIP: [The AIRAC Process on GitHub](https://github.com/VATSIM-UK/UK-Sector-File/wiki/The-AIRAC-Process-on-GitHub)
