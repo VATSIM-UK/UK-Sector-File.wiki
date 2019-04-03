@@ -18,7 +18,10 @@ The drawings on Google Earth should include the following
 ## Using Image Overlays
 Sometimes, the aerial image provided by Google isn't up to date, and won't reflect the current layout of the airfield. For these situations, you can use the image overlay tool in Google Earth.
 
-The image below shows a new, amended parking chart, overlayed on Glasgow. Cul de-sac N has been extended to include stand 37, we can use the outlines provided on the chart to draw the apron region in this section, rather than the aerial image. Use the surrounding taxiways/buildings to align the chart to the aerial image
+The image below shows a new, amended parking chart, overlayed on Glasgow. Take a screenshot of a chart, save it to your PC, then overlay onto the Google Earth image - you will have to do some adjusting to get it to fit nicely! Use the surrounding taxiways/buildings to align the chart to the aerial image.
+
+Cul de-sac N has been extended to include stand 37, we can use the outlines provided on the chart to draw the apron region in this section, rather than the aerial image. 
+
 ![Glasgow Image Overlay](https://i.gyazo.com/7497d518f9584b90dafbe4013e69ec3f.jpg)
 
 ## Converting KMZ to SCT
@@ -27,7 +30,8 @@ The file can then be parsed by a converter to convert to the SCT format.
 The output of the converter should then be checked, comments added and ordered according to the draw order, explained below.
 
 ## Understanding EuroScope Draw Order
-EuroScope reads the data from the sector file sequentially and as such, will draw regions on top of one another. It is important to plan the order in which regions are drawn, to not only ensure that the data is displayed correctly, but if done well can reduce the amount of data, reducing associated loading time. The GIF below shows the layers being added to the Glasgow SMR, one on top of another to highlight the EuroScope draw logic
+EuroScope reads the data from the sector file sequentially and as such, will draw regions on top of one another. It is important to plan the order in which regions are drawn, to not only ensure that the data is displayed correctly, but if done well can reduce the amount of data, reducing associated loading time. The GIF below shows the layers being added to the Glasgow SMR, one on top of another to highlight the EuroScope draw logic:
+
 ![](https://media.giphy.com/media/3oEhmCmotaH9QoqJuo/giphy.gif)
 
 The order for this particular SMR is:-
