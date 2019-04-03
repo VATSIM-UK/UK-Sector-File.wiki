@@ -1,6 +1,8 @@
 Alternative Sector Ownership is a powerful and useful tool that has been setup within the UK Sector File to enable observers and mentors to see the same area 'lit up' - or 'owned' - as that of the controller they are observing or teaching. 
 
-As an observer, you need to make a quick change to the .ese file each time you get a new version of the sector file, but otherwise, it couldn't be any more hassle free (or anti-faff)! [Please note, that at this time, it is only possible to observe area sectors with _full _alternative ownership functionality.]
+As an observer, you need to make a quick change to the .ese file each time you get a new version of the sector file, but otherwise, it couldn't be any more hassle free (or anti-faff)! 
+
+[Please note that, at this time, it is only possible to _observe_ **area** sectors - and not TWR/APP - with full alternative ownership. This does not apply to mentoring.]
 
 # Set Up
 
