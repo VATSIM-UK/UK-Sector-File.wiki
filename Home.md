@@ -8,6 +8,8 @@ Here, authors will:
 * **explain how (and why) our files are formatted in the way they are** - bear in mind that this might be more of an _attempt _to describe why the formatting is done in such ways... sometimes it's just because it is!;
 * **provide step-by-step guides to creating new features (e.g. an SMR)**.
 
+See the sidebar for links to pages to get you started!
+
 ***
 
 The [EuroScope Wiki](http://www.euroscope.hu/mediawiki/index.php?title=Main_Page) contains some information about:
