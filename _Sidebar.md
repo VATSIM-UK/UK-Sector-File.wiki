@@ -28,7 +28,7 @@ Repository Folders:
 * Doc
 * [Misc](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc)
     * [Upper Airspace Bases](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases#miscfreetext_airspace-basestxt)
-* [Navaids](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids)
+* [Navaids](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids) (Fixes/NDBs/VORs)
 * Ownership
 * [Sectors](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Sectors)
 
