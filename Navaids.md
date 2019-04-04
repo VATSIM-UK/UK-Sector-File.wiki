@@ -1,5 +1,7 @@
 The files in this folder all take a very similar format, but there are a few slight differences and some specifics to know about the various different files for fixes.
 
+Note that for any RNAV fixes specific to an airport (RNAV approaches/RNAV1 SIDs), please see [this entry](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Fixes.txt).
+
 # FIXES_*
 
 These take the format of a 5 character fix name, followed by a 10 digit coordinate format.
