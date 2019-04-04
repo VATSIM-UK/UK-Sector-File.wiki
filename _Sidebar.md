@@ -1,6 +1,7 @@
 For Sector File Users:
 * [Using Alternative Ownership](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Alternative-Ownership)
 * [Using 'Adjacent Departure Airports'](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-'Adjacent-Departure-Airports')
+* [Using Controller Identifiers](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Controller-Identifiers)
 
 For Developers:
 * WIP: [The AIRAC Process on GitHub](https://github.com/VATSIM-UK/UK-Sector-File/wiki/The-AIRAC-Process-on-GitHub)
