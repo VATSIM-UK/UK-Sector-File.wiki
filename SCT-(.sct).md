@@ -10,7 +10,7 @@
 
 [[FIXES]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids)
 
-* except, fixes relating to RNAV SIDs, STARs, or approaches at airports, which are contained in Airports\EG**\Fixes.txt files
+* except, fixes relating to RNAV SIDs, STARs, or approaches at airports, which are contained in [Airports\EG**\Fixes.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Fixes.txt) files
 
 [GEO]
 
