@@ -2,8 +2,10 @@ Controller Identifiers are those that appear to the left of callsigns in the Con
 
 Note, that any position with a number assigned is not defined or being picked up as in the .ese. These can be shown/hidden by toggling the 'U' at the top of the list.
 
-![](http://prntscr.com/ql1bmm)
-![](http://prntscr.com/ql1bq3)
+![](https://i.ibb.co/q0MfkCQ/download-1.png)
+![](https://i.ibb.co/rZnYrNr/download.png)
+
+[Left showing unidentified controllers; Right showing all controllers defined in the sector file]
 
 ## TAG Handoff
 Using EuroScope command line, you can initiate a controller handoff with a controller identifier - you can even do this for unidentified controllers, with just a number. [I sometimes find this method is easier when handing over a sector, rather than scrolling through the list and finding the relief controller for each aircraft.]
