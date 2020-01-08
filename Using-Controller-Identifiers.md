@@ -8,7 +8,7 @@ Note, that any position with a number assigned is not defined or being picked up
 [Left showing unidentified controllers; Right showing all controllers defined in the sector file]
 
 ## TAG Handoff
-**NB:** If the Sector Exit List is predicting the next sector the aircraft will enter correctly, you can hover the tag and press F4 or just use the handoff function. This guide is useful when you want to _manually_ handoff, for one reason or another...
+**NB:** If the Sector Exit List is predicting the next sector the aircraft will enter correctly, you can hover over the tag and press F4 or just use the handoff function. This guide is useful when you want to _manually_ handoff, for one reason or another...
 
 Using EuroScope command line, you can initiate a controller handoff with a controller identifier - you can even do this for unidentified controllers, with just a number. [I sometimes find this method is easier when handing over a sector, rather than scrolling through the list and finding the relief controller for each aircraft.]
 
