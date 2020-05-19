@@ -22,10 +22,12 @@ We are currently in transition towards the new system. As a result, the below sh
     * Montrose
     * Moray
     * Tyne
+
 * PX West (New)
     * Central (Hi)
     * Deancross
     * Rathlin
+
     * **Terminal Control**
         * Antrim
         * Central (Lo)
@@ -34,12 +36,13 @@ We are currently in transition towards the new system. As a result, the below sh
         * Tay
 
 * AC North (New)
-    * Sector 3
-    * Sector 4
-    * Sector 7
-    * Sector 10
-    * Sector 11
-    * **Manchester TMA**
+    * Sector 3 (Lakes)
+    * Sector 4 (Lakes)
+    * Sector 7 (Lakes)
+    * Sector 10 (North Sea)
+    * Sector 11 (North Sea)
+
+    * **Manchester Prestwick Control (MPC)**
         * North
         * East
         * Sector 29
@@ -57,26 +60,34 @@ We are currently in transition towards the new system. As a result, the below sh
     * Sector 35
     * UL18
 
-* AC Central (Part Old, Part New)
-    * Daventry
-    * Clacton
-        * **Terminal Control (North and East)**
-            * ABBOT
-            * TC NE
-            * TC NW
-            * TC DAGGA
-            * TC JACKO
-            * TC REFSO
-            * TC SABER
+* AC Central (New)
+    * Sector 27 (Daventry)
+    * Sector 28 (Daventry)
+    * Sector 32 (Daventry)
+    * Sector 12 (Clacton)
+    * Sector 13 (Clacton)
+    * Sector 14 (Clacton)
+
+    * **Terminal Control (North and East)**
+        * ABBOT
+        * TC LAM
+        * TC LOREL
+        * TC NE Deps
+        * TC NW
+        * TC DAGGA
+        * TC JACKO
+        * TC REFSO
+        * TC SABER
 
 * AC South (Old)
     * Worthing
     * Dover
-        * **Terminal Control (South & Capital)**
-            * TC SE
-            * TC SW
-            * TC CPT
-            * TC VATON
+
+    * **Terminal Control (South & Capital)**
+        * TC SE
+        * TC SW
+        * TC CPT (part of Worthing on VATSIM)
+        * TC VATON (part of Worthing on VATSIM)
 
 
 ## Data Format
