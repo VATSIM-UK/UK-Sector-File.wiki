@@ -12,10 +12,10 @@ See the sidebar for links to pages to get you started!
 
 ***
 
-The [EuroScope Wiki](https://web.archive.org/web/20181022032236/http://www.euroscope.hu:80/mediawiki/index.php?title=Main_Page) contains some information about:
-* the [contents (and format) of ESE files](https://web.archive.org/web/20181023202554/http://www.euroscope.hu/mediawiki/index.php?title=ESE_Files_Description);
-* the [definition of positions](https://web.archive.org/web/20181023202609/http://www.euroscope.hu/mediawiki/index.php?title=Positions_definition);
-* the definition of [sectorlines](https://web.archive.org/web/20181023203254/http://www.euroscope.hu/mediawiki/index.php?title=SECTORLINE_Definition) and [sectors](https://web.archive.org/web/20181023202848/http://www.euroscope.hu/mediawiki/index.php?title=SECTOR_Definition).
+The [EuroScope Wiki](https://www.euroscope.hu/wp/documentation-about-euroscope/) contains some information about:
+* the [contents (and format) of ESE files](https://www.euroscope.hu/wp/ese-files-description/);
+* the definition of positions (same page);
+* the definition of sectorlines and sectors (same page).
 
 ***
 
