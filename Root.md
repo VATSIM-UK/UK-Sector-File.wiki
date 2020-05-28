@@ -23,7 +23,7 @@ The [INFO] section is the first within the .sct file, and the generator simply p
 
 **Lines 6 & 7 - No. of NM per degree of lat/long** - lines of latitude are always parallel, so the first of these lines is 60 in most cases. Lines of longitude converge towards the poles, so with distance from the equator, the value of line 7 should decrease in order to 'squeeze' the sector so that it appears normal on the scope. However, EuroScope uses the coordinate on line 4 to calculate the number of nautical miles per degree of longitude automatically, so the value of these lines is, in effect, redundant.
 
-**Line 8 - Magnetic Variation** - this is used to rotate the display on the scope such that features are aligned to magnetic north.
+**Line 8 - Magnetic Variation** - this is used to rotate the display on the scope such that features are aligned to magnetic north. The sign for this value goes against standard convention -- variation should be positive for **westerly** variation and negative for **easterly** variation. 
 
 **Line 9 - Sector Scale Factor**
 
