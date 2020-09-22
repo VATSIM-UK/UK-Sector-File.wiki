@@ -72,4 +72,4 @@ Select either '_Mentoring FIN_' or '_Mentoring TWR/APP_', then click **OK** to c
 
 Select the '_Observing_ [SECTOR DESCRIPTION]' that corresponds to the position you are mentoring, then click **OK** to close the window!
 
-If mentoring SCO_CTR, whilst STC_CTR is also online either as a controller or as another mentoring session, you should select '_Observing Scottish FIR (excl. STC_CTR)_'. [This will be implemented when [this pull request](https://github.com/VATSIM-UK/UK-Sector-File/pull/1666) is merged]
+If mentoring SCO_CTR, whilst STC_CTR is also online either as a controller or as another mentoring session, you should select '_Observing Scottish FIR (excl. STC_CTR)_'.
