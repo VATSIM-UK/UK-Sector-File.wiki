@@ -9,7 +9,6 @@ For Developers:
 * More specifically, on [submitting pull requests](https://github.com/VATSIM-UK/UK-Sector-File/blob/master/.github/Contributing.md#pull-requests)...
 * [Coordinates](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Coordinates)
 * [How to Create SMR Displays](https://github.com/VATSIM-UK/UK-Sector-File/wiki/How-to-Create-SMR-Displays)
-* [Euroscopes Colour Formating](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Euroscopes-Colour-Formating)
 * [Using Labels](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Label-Usage)
 * [Using Milestones](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Milestones)
 * [Using Projects](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Projects)
