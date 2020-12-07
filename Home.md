@@ -5,7 +5,7 @@
 Here, authors will:
 * **provide tips on how to use the sector file**;
 * **describe the contents of the repository**;
-* **explain how (and why) our files are formatted in the way they are** - bear in mind that this might be more of an _attempt _to describe why the formatting is done in such ways... sometimes it's just because it is!;
+* **explain how (and why) our files are formatted in the way they are** - bear in mind that this might be more of an _attempt_ to describe why the formatting is done in such ways... sometimes it's just because it is!;
 * **provide step-by-step guides to creating new features (e.g. an SMR)**.
 
 See the sidebar for links to pages to get you started!
