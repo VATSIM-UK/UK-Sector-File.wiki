@@ -9,5 +9,6 @@ e.g. `OLEVI N051.11.17.400 E000.06.11.300`
 _What type of fixes would be contained within this file?_
 1. Any that relate to an airport's RNAV approach(es), and do not appear in ENR 4.4.
 2. Any that relate to an airport's RNAV SIDs, and again, do not appear in ENR 4.4.
+3. Any that relate to an airport's 'Air network' used for making and running sweatbox files.
 
 e.g. [Gatwick's file](https://github.com/VATSIM-UK/UK-Sector-File/blob/master/Airports/EGKK/Fixes.txt)
