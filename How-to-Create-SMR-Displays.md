@@ -30,9 +30,7 @@ The file can then be parsed by a converter to convert to the SCT format.
 The output of the converter should then be checked, comments added and ordered according to the draw order, explained below.
 
 ## Understanding EuroScope Draw Order
-EuroScope reads the data from the sector file sequentially and as such, will draw regions on top of one another. It is important to plan the order in which regions are drawn, to not only ensure that the data is displayed correctly, but if done well can reduce the amount of data, reducing associated loading time. The GIF below shows the layers being added to the Glasgow SMR, one on top of another to highlight the EuroScope draw logic:
-
-![](https://media.giphy.com/media/3oEhmCmotaH9QoqJuo/giphy.gif)
+EuroScope reads the data from the sector file sequentially and as such, will draw regions on top of one another. It is important to plan the order in which regions are drawn, to not only ensure that the data is displayed correctly, but if done well can reduce the amount of data, reducing associated loading time.
 
 The order for this particular SMR is:-
 1. Apron/Taxiway
@@ -101,4 +99,4 @@ The text you wish to display should be at the start of the line with quote marks
 ```
 
 ## Help
-Help is provided on the [VATSIM UK Community Forums](https://community.vatsim.uk/forum/193-uk-sector-file-controller-pack/), so if you have any questions put a topic up and someone will help! Or, use the #ops_uk_sectorfile channel in Slack.
+Help is provided on the [VATSIM UK Community Forums](https://community.vatsim.uk/forum/193-uk-sector-file-controller-pack/), so if you have any questions put a topic up and someone will help! Or, use [Discord](https://www.vatsim.uk/discord)
