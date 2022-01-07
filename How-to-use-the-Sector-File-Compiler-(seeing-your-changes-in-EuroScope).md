@@ -20,6 +20,15 @@ You will need to download the one relevant for your operating system (for most u
 
 The following instructions will be mostly Windows-specific - if you are a Linux or a Mac user, and you are unsure of how to proceed, just put a message in the #sector_file_development channel on the VATSIM UK Discord and we'd be happy to help.
 
+# Preparing the compiler
+
+The Compiler will have saved into your Downloads folder. We need to move it into the folder containing your repo. It will then look something like this:
+![image](https://user-images.githubusercontent.com/14115426/148580923-5d7aec94-38a0-4f45-83c1-c8d188fc5ab9.png)
+
+To run it on Windows, we need to add .exe to the end of the filename to be able to run it. E.g. `cli-windows-x64` becomes `cli-windows-x64.exe`
+
+Git is configured so that it should ignore the new .exe, and so shouldn't ask you if you want to commit the file.
+
 # If you are an existing contributor and have already pushed the changes to a PR
 
 If the changes are already published to a PR, then on the PR page, click the 'Checks' tab. 
