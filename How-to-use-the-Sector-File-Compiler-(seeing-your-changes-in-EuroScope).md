@@ -22,13 +22,48 @@ The following instructions will be mostly Windows-specific - if you are a Linux 
 
 # Preparing the compiler
 
-The Compiler will have saved into your Downloads folder. We need to move it into the folder containing your repo. It will then look something like this:
+The Compiler will have saved into your Downloads folder. We need to move it into the root of the folder containing your repo. It will then look something like this:
 ![image](https://user-images.githubusercontent.com/14115426/148580923-5d7aec94-38a0-4f45-83c1-c8d188fc5ab9.png)
 
 To run it on Windows, we need to add .exe to the end of the filename to be able to run it. E.g. `cli-windows-x64` becomes `cli-windows-x64.exe`
 
 Git is configured so that it should ignore the new .exe, and so shouldn't ask you if you want to commit the file.
 
+We also need to create a new folder - call this `.bin`.
+
+Your repo folder should now look like this:
+
+![image](https://user-images.githubusercontent.com/14115426/148583854-0f6b8951-5094-491c-84eb-554b220ee9db.png)
+
+
+# Running the compiler
+
+We can now run the compiler. In the top bar, where the filepath is, replace this with `powershell` and click enter:
+![image](https://user-images.githubusercontent.com/14115426/148582168-6301f5d3-f3c8-4527-8de5-583f5ae81d21.png)
+
+This will open a Powershell window. This is where we will run the command for the compiler.
+
+For the purposes of this how-to, the command you want to run is:
+`./cli-windows-x64.exe --config-file compiler.config.json --no-wait`
+
+> What do this mean? \
+> `./` allows us to run the command \
+> `cli-windows-x64.exe` is the name of the file \
+> `--config-file` sets the config file we want to use - that's the one included with the repo, compiler.config.json \
+> `--no-wait` means that the compiler doesn't require a keypress to exit
+
+The compiler will then run, if everything is setup correctly, and the output should look like this (if your changes pass the validation):
+![image](https://user-images.githubusercontent.com/14115426/148585902-fa0ac82d-f9b1-4a5e-92fe-d9c6da38ceaf.png)
+
+If your changes did not pass the validation, the compiler will output a list of errors, which must be fixed in order to compile. These are usually fairly self-explanatory (check formatting, etc.), but if you run into trouble #sector_file_development on the VATSIM UK Discord is your friend.
+
+Inside the .bin folder we made earlier, the compiled files can be found:
+
+![image](https://user-images.githubusercontent.com/14115426/148587176-72a67cff-4349-42c9-a9fa-6bc49a4c33f9.png)
+
+# Checking them in EuroScope
+
+These can then be loaded in EuroScope under Open SCT -> Load Sector File. You will then need to reload the ASR you wish to check.
 # If you are an existing contributor and have already pushed the changes to a PR
 
 If the changes are already published to a PR, then on the PR page, click the 'Checks' tab. 
