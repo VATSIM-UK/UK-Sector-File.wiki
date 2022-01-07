@@ -71,7 +71,7 @@ In your local file explorer, you'll notice it has the same structure as the GitH
 Make the changes required to fix the issue  - see specific pages in the wiki for how to do this. Generally, you'll make the changes in your sectorfile and test them before you then copy them into the GitHub files.
 Make sure you save the file before you move on.
 
-You should test the changes before you commit them - [here's how to use the Sector File Compiler]().
+You should test the changes before you commit them - [here's how to use the Sector File Compiler](https://github.com/VATSIM-UK/UK-Sector-File/wiki/How-to-use-the-Sector-File-Compiler-(seeing-your-changes-in-EuroScope)).
 
 # You've got to commit
 
