@@ -12,6 +12,14 @@ If you are an existing contributor and have already pushed the changes to a PR, 
 
 # Downloading the compiler
 
+The Compiler repo can be found at [https://github.com/VATSIM-UK/sector-file-compiler](https://github.com/VATSIM-UK/sector-file-compiler). The README contains plenty of useful information on advanced configuration, etc., but that's outside the scope of this how-to.
+We want to download the latest version of the Compiler. Go to [https://github.com/VATSIM-UK/sector-file-compiler/releases](https://github.com/VATSIM-UK/sector-file-compiler/releases). The top one is the latest, and each release has a set of 'Assets' attached:
+![image](https://user-images.githubusercontent.com/14115426/148574297-5d36273d-4517-48d4-8a7b-305e4592e4a5.png)
+
+You will need to download the one relevant for your operating system (for most users, this will be the Windows one - cli-windows-x64). Just click it to download.
+
+The following instructions will be mostly Windows-specific - if you are a Linux or a Mac user, and you are unsure of how to proceed, just put a message in the #sector_file_development channel on the VATSIM UK Discord and we'd be happy to help.
+
 # If you are an existing contributor and have already pushed the changes to a PR
 
 If the changes are already published to a PR, then on the PR page, click the 'Checks' tab. 
