@@ -41,10 +41,10 @@ Once this has completed, under 'Current branch' click 'New branch'.
 
  ![enter image description here](https://user-images.githubusercontent.com/14115426/101282299-49720f80-37cc-11eb-959d-9b74fa0d20a0.png)
 
-This should be titled with the issue number (of the issue being fixed) and a couple of words relevant to the issue. If you want hyphens in your title (as below), simply enter a space and - will be inserted for you.
+This should be titled as `issue-{issue number}`, e.g. `issue-1234`.
 Click 'create branch'.
 
-![enter image description here](https://user-images.githubusercontent.com/14115426/101282354-a1a91180-37cc-11eb-8622-cbf54a5bd486.png)
+![](https://user-images.githubusercontent.com/14115426/182425566-3b4655c7-017f-47e1-acea-1efe982dd8a7.png)
 
 This should be done automatically, but ensure the branch you just created is selected under 'Current Branch'
 
