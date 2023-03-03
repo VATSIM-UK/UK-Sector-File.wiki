@@ -4,7 +4,7 @@ For Sector File Users:
 * [Using Controller Identifiers](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Controller-Identifiers)
 
 For Developers:
-* [First Time Contributor's Guide](https://github.com/VATSIM-UK/UK-Sector-File/wiki/First-Time-Contributor's-Guide)
+* [First Time Contributor's Guide](https://github.com/VATSIM-UK/UK-Sector-File/blob/main/.github/First%20time%20contributors'%20guide.md)
 * WIP: [The AIRAC Process on GitHub](https://github.com/VATSIM-UK/UK-Sector-File/wiki/The-AIRAC-Process-on-GitHub)
 * [Contributing Guide](https://github.com/VATSIM-UK/UK-Sector-File/blob/master/.github/Contributing.md)
 * More specifically, on [submitting pull requests](https://github.com/VATSIM-UK/UK-Sector-File/blob/master/.github/Contributing.md#pull-requests)...
