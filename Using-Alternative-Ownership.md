@@ -1,12 +1,12 @@
-Alternative Sector Ownership is a powerful and useful tool that has been setup within the UK Sector File to enable observers and mentors to see the same area 'lit up' - or 'owned' - as that of the controller they are observing or teaching. 
+Alternative Sector Ownership is a powerful and useful tool enabling observers and mentors to see the same area 'lit up' - or 'owned' - as that of the controller they are observing or teaching.
 
-As an observer, you need to make a quick change to the .ese file each time you get a new version of the sector file, but otherwise, it couldn't be any more hassle free (or anti-faff)! 
+As an observer, you will need to make a quick change to the .ese file each time you get a new version of the sector file.
 
 ***
 
 **Note:** It is only possible to _observe_ **area** sectors - not TWR/APP positions - with full alternative ownership. (This does not apply to mentoring.)
 
-**Note:** All of these alternative ownerships only work as long as your primary frequency is **199.998** - i.e. that no primary frequency is selected within the voice setup dialog.
+**Note:** All of these alternative ownerships only work as long as your primary frequency is **199.998** - i.e. do not select a primary frequency in the voice setup dialog unless you are mentoring and have taken over the frequency.
 
 # Set Up
 
@@ -14,19 +14,17 @@ Open up the UK.ese file, and look for the following line, which is clearly label
 
 `EXAMPLE_OBS::199.998:O:O:EXAMPLE:OBS:-:-:`
 
-As an Observer, I use the callsign HS_OBS, so I need to make the following change:
+Depending on your typical observing callsign, replace 'EXAMPLE' with that:
 
 `HS_OBS::199.998:O:O:HS:OBS:-:-:`
 
-Note, that if you use an INS callsign to observe, you would need to change this also:
+If you use an INS callsign to observe, you need to change both instances OBS to INS:
 
 `HS_INS::199.998:O:O:HS:INS:-:-:`
 
 You will need to **make this change each time you update your sector file**, as it won't be carried over between versions (for obvious reasons).
 
-Done!
-
-# Using Alternative Ownership...
+# Using Alternative Ownership
 
 Open up the profile as normal that you would like to observe or mentor using, and connect up to the network.
 * **Observing?** You must use the callsign you specified in the .ese file, as above
@@ -39,13 +37,13 @@ Then, go to _OTHER SET_, and open _Sector ownership setup ..._
 
 Now click _Select All_
 
-**IMPORTANT!** We have a lot of sectors in the UK and a complicated file, so EuroScope may now look like it's frozen and is going to crash (to desktop). It won't! **Give it a moment**, it will recover, just don't touch anything else!
+:warning: **IMPORTANT!** We have a lot of sectors in the UK and a complicated file, so EuroScope will look like it's not responding after you press Select All. Do not touch anything and wait this out. :raised_hand: EuroScope will return!
 
 ![](https://i.imgur.com/3Fj2ahB.png)
 
-Now, once EuroScope has had its moment, you should select the drop-down where it will, for now, say _Default_:
+Once EuroScope has started responding again, select the drop-down where it currently says _Default_:
 
-Instructions from then on are dependent on what role you would like, so pick the appropriate section below.
+Instructions from then on are dependent on what role you would like, so pick the appropriate section below:
 * [Observer](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Alternative-Ownership#as-an-observer)
 * [TWR/APP Mentor](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Alternative-Ownership#as-a-twrapp-mentor)
 * [Area Mentor](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Using-Alternative-Ownership#as-an-area-mentor)
