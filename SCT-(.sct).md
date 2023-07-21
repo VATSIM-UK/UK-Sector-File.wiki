@@ -2,7 +2,7 @@
 
 [[AIRPORT]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Basic.txt)
 
-[RUNWAY]
+[[RUNWAY]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Runway.txt)
 
 [[VOR]](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids#vor_non-uk--vor_uk)
 
