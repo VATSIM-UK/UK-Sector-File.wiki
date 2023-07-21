@@ -3,7 +3,7 @@
 We only include runway definitions for airports that meet one or more of the following criteria:
 
 * Is situated inside controlled airspace
-* Has a defined TWR/APP position (i.e. an ATC service)
+* Has a defined TWR/APP position (i.e. an ATC service - not an AFIS/AG!)
 * Has SIDs/STARs (or uses STARs of a nearby airfield for inbound IFR aircraft)
 * Has Instrument Approach Procedures
 * Has a defined ATIS frequency
