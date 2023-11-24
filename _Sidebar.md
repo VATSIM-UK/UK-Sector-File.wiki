@@ -24,7 +24,7 @@ Repository Folders:
     * [Fixes.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Fixes.txt)
     * [Runway.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Runway.txt)
     * [VRPs.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/VRPs.txt)
-* Airways
+* ATS Routes
 * ARTCC
     * [Danger Areas](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Danger-Areas)
 * Doc
