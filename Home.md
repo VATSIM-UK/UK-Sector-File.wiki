@@ -19,4 +19,4 @@ The [EuroScope Wiki](https://www.euroscope.hu/wp/documentation-about-euroscope/)
 
 ***
 
-Over the coming weeks and months, this Wiki will elaborate on the contents of the ESE and how the UK uses/adds elements not described on the EuroScope Wiki, in addition to a comprehensive guide to the files that make up our SCT file. In the meantime, if you require any support, our Discord channel ('#sector_file') is the best place to find assistance!
+Over the coming weeks and months, this Wiki will elaborate on the contents of the ESE and how the UK uses/adds elements not described on the EuroScope Wiki, in addition to a comprehensive guide to the files that make up our SCT file. In the meantime, if you require any support, our Discord channel ('#sector-file-development') is the best place to find assistance!
