@@ -35,7 +35,7 @@ Unless our method for splitting the world up into latitudes and longitudes chang
 
 # FIXES_Non-UK
 
-Significant fixes, usually those associated with an agreement or sectorisation, that are relevant to UK controllers. These don't all come from one document and you might find that some of them don't exist anymore. But additions to this file will be few and far between.
+The files in this folder hold fixes nearby to, but outside of, the UK FIRs. Not all fixes in the neighbouring FIRs are included for brevity. However all significant fixes (including usually those associated with an agreement or sectorisation) that are relevant to UK controllers should be. These don't all come from one document and some fixes are definied with different precisions in the various countries' AIPs, so we use the order of preference that UK fixes are definied in FIXES_UK only, then others in the order `Norway > Netherlands > France > Ireland > Belgium > Other` as this seems to typically result in the more precise definition being used.
 
 # FIXES_Old
 
