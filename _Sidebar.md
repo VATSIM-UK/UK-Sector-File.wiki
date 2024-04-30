@@ -16,6 +16,9 @@ For Developers:
 
 Repository Folders:
 * [Root](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root)
+    * [Comments.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root#commentstxt)
+    * [Colours.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root#colourstxt)
+    * [Info.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root#infotxt)
 * [_data](https://github.com/VATSIM-UK/UK-Sector-File/wiki/_data)
 * [Agreements](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Agreements)
 * Airports
