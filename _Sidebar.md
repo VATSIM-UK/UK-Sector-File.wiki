@@ -22,6 +22,7 @@ Repository Folders:
 * [_data](https://github.com/VATSIM-UK/UK-Sector-File/wiki/_data)
 * [Agreements](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Agreements)
 * Airports
+    * [SMR](https://github.com/VATSIM-UK/UK-Sector-File/wiki/SMR) folder
     * [Airspace_Bases.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases)
     * [Basic.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Basic.txt)
     * [Fixes.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Fixes.txt)
