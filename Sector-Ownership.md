@@ -1,6 +1,6 @@
 ## Folder Structure
 
-The ownership folder is divided into the primary sector groupings used across all sectors in the UK. In addition, there is a folder for alternate and non-UK. Each folder for the primary sectors contains a number of files depending on how the airspace is defined (see below). The alternate folder contains definitions for the adjacent airports definitions. The non-UK folder contains sector definitions for our neighbours. 
+The `Sector Ownership` folder is divided into the primary sector groupings used across all sectors in the UK. In addition, there is a folder for `Alternate` and `Non-UK`. Each folder for the primary sectors contains a number of files depending on how the airspace is defined (see below). The `Alternate` folder contains definitions for the adjacent airports definitions. The `Non-UK` folder contains sector definitions for our neighbours. 
 
 ## Airspace Definition
 
@@ -100,4 +100,4 @@ We are currently in transition towards the new system. As a result, the below sh
  * SECTOR: Any Name for that airspace, normally numbered according to documentation and the levels: Base of Airspace:Top of Airspace
  * OWNER: The list of positions who owns this airspace, with the first in the list having priority over the second and so on.
  * ALT OWNER: The list for observing this airspace
- * BORDER:A closed border of lines separated by ```:``` with each line defined in the [sectors section](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Sectors)
+ * BORDER:A closed border of lines separated by ```:``` with each line defined in the [Sector Boundaries section](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Sector-Boundaries)
