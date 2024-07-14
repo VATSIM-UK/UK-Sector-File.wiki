@@ -34,7 +34,7 @@ Repository Folders:
 * [Area Positions](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Area-Positions)
 * Doc
 * [Misc Geo](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc-Geo)
-* [Misc](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc)
+* [Misc Other](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc-Other)
     * [Upper Airspace Bases](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases#miscfreetext_airspace-basestxt)
 * [Misc Regions](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc-Regions)
 * [Navaids](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Navaids) (Fixes/NDBs/VORs)
