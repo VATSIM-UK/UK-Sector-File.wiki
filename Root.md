@@ -11,6 +11,14 @@ Colours are stored in a 24-bit integer format, where the left most 8 bits are th
 
 `(BLUE x 65536) + (GREEN x 256) + RED`
 
+### Previewing colours
+
+There is a Google Collab that has been created to enable the previewing of defined colours. It is available [here]( https://colab.research.google.com/drive/14aMXfiKL6yt4f2QfVtFIH9ywr_P8zmuf?usp=sharing) and usage is as described below:
+1. Click the 'play' button at the top-left of the first code block ![image](https://github.com/user-attachments/assets/ecf623ce-45fe-4f33-9fd8-a6f4671aa3ce)
+1. Paste the contents of the Colours.txt file in the box that appears ![image](https://github.com/user-attachments/assets/eaa13b3c-ee59-47ce-ba3e-0e7399f021da)
+1. Press the second 'play' button ![image](https://github.com/user-attachments/assets/b405c451-9963-4f19-9059-10a5bb644881)
+1. See the results at the bottom of the page.
+
 # Info.txt
 
 The [INFO] section is the first within the .sct file, and the generator simply places the contents of Info.txt into this section, replacing {VERSION} in the way mentioned above.
