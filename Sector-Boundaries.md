@@ -2,11 +2,11 @@ This area of the sector file contains the definition for dynamic sector boundari
 
 ## File Structure
 
-Dynamic sector boundaries are contained within the \Sectors folder. These are generally named Lines - {Unit}.txt
+Dynamic sector boundaries are contained within the `\Sector Boundaries` folder. These are generally named `Lines - {Unit}.txt`
 
 These files define the borders of different sectors, giving them a name to call up in the sector ownership files.
 
-Static sector boundaries are defined in Sector\Static\\{Unit}\\{Sector}.txt These allow user to draw permanent depictions of a specific sector and are generally used to aid drawing sector diagrams.
+Static sector boundaries are defined in `Sector Boundaries\Static\\{Unit}\\{Sector}.txt` files. These allow users to draw permanent depictions of a specific sector and are generally used to aid drawing sector diagrams.
 
 Dynamic sector boundaries will be called up in the [SECTORLINE] section of the .ese file.
 
