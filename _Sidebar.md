@@ -20,6 +20,9 @@ Repository Folders:
     * [Colours.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root#colourstxt)
     * [Info.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Root#infotxt)
 * [_data](https://github.com/VATSIM-UK/UK-Sector-File/wiki/_data)
+* ARTCC
+    * [Danger Areas](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Danger-Areas)
+* ATS Routes
 * [Agreements](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Agreements)
 * Airports
     * [SMR](https://github.com/VATSIM-UK/UK-Sector-File/wiki/SMR)
@@ -28,9 +31,7 @@ Repository Folders:
     * [Fixes.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Fixes.txt)
     * [Runway.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Runway.txt)
     * [VRPs.txt](https://github.com/VATSIM-UK/UK-Sector-File/wiki/VRPs.txt)
-* ATS Routes
-* ARTCC
-    * [Danger Areas](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Danger-Areas)
+* [Area Positions](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Area-Positions)
 * Doc
 * [Misc](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Misc)
     * [Upper Airspace Bases](https://github.com/VATSIM-UK/UK-Sector-File/wiki/Airspace-Bases#miscfreetext_airspace-basestxt)
