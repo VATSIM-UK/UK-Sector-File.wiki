@@ -1,4 +1,9 @@
-<img src="https://www.vatsim.uk/images/branding/vatsimuk_blackblue.png">
+<!-- Image will detect light/dark mode display set and displays as appropriate. -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.vatsim.uk/images/branding/vatsimuk_blackblue.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.vatsim.uk/images/branding/vatsimuk_whiteblue.png">
+  <img alt="VATUK Logo" src="https://www.vatsim.uk/images/branding/vatsimuk_blackblue.png">
+</picture>
 
 # Welcome to the UK Sector File Wiki!  
 
